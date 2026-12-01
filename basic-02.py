@@ -12,5 +12,5 @@ print("name:" + name)
 print("flag1:" + str(flag1))
 print("flag2:" + str(flag2))
 #檢查
-print(Type(miles))
-print(Type(flag1))
+print(type(miles))
+print(type(flag1))
