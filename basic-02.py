@@ -2,7 +2,7 @@
 from typing_extensions import Type
 counter = 100 #int type
 miles = 1000.0 #float
-name = "John" #string
+name = "Jimmy" #string
 flag1 = True #bool
 flag2 = False #bool
 #使用
